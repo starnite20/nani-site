@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nani - Bot Discord</title>
+    <style>
+        /* Style général */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Arial', sans-serif;
+            background-color: #0d0d0d;
+            color: #fff;
+            overflow-x: hidden;
+            cursor: none;
+            /* cacher le curseur par défaut */
+        }
+
+        header {
+            text-align: center;
+            padding: 80px 20px 40px 20px;
+        }
+
+        h1 {
+            font-size: 4em;
+            color: #00fff7;
+            text-shadow: 0 0 10px #00fff7, 0 0 20px #00fff7;
+        }
+
+        p {
+            font-size: 1.2em;
+            max-width: 700px;
+            margin: 20px auto;
+            line-height: 1.6;
+            color: #ccc;
+        }
+
+        /* Boutons néon */
+        .btn {
+            display: inline-block;
+            margin: 20px;
+            padding: 15px 40px;
+            font-size: 1.2em;
+            font-weight: bold;
+            color: #fff;
+            text-decoration: none;
+            border: 2px solid #00fff7;
+            border-radius: 8px;
+            position: relative;
+            transition: 0.3s;
+            text-shadow: 0 0 5px #00fff7;
+        }
+
+        .btn:hover {
+            color: #00fff7;
+            box-shadow: 0 0 20px #00fff7, 0 0 40px #00fff7, 0 0 60px #00fff7;
+        }
+
+        /* Section infos */
+        section {
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        /* Curseur personnalisé multicolor */
+        .trail {
+            position: fixed;
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+            pointer-events: none;
+            background: conic-gradient(#ff0000, #00ff00, #0000ff, #ff00ff, #ffff00, #ff0000);
+            mix-blend-mode: lighten;
+            transform: translate(-50%, -50%);
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Nani</h1>
+        <p>Le bot Discord qui rend votre serveur vivant ! Commandes fun, modération, et plus encore.</p>
+        <a href="https://discord.com/oauth2/authorize?client_id=1480155725706694776&permissions=8&integration_type=0&scope=bot"
+            class="btn">Ajouter Nani à votre serveur</a>
+        <a href="https://discord.gg/aEFan6WFAV" class="btn">Rejoindre le support</a>
+    </header>
+
+    <section>
+        <h2>À propos de Nani</h2>
+        <p>
+            Nani est un bot polyvalent pour Discord offrant des fonctionnalités de modération,
+            des commandes amusantes, et des outils interactifs pour dynamiser votre serveur.
+            Simple à configurer et rapide à utiliser, Nani deviendra vite indispensable !
+        </p>
+    </section>
+
+    <div class="trail"></div>
+
+    <script>
+        const trail = document.querySelector('.trail');
+
+        document.addEventListener('mousemove', e => {
+            trail.style.left = e.clientX + 'px';
+            trail.style.top = e.clientY + 'px';
+        });
+    </script>
+
+</body>
+
+</html>
